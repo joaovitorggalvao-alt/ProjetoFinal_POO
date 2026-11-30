@@ -35,6 +35,7 @@
             mnuCascata = new ToolStripMenuItem();
             mnuHorinzontal = new ToolStripMenuItem();
             mnuVertical = new ToolStripMenuItem();
+            cascataToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -71,11 +72,10 @@
             // 
             // mnuCascata
             // 
-            mnuCascata.DropDownItems.AddRange(new ToolStripItem[] { mnuHorinzontal, mnuVertical });
+            mnuCascata.DropDownItems.AddRange(new ToolStripItem[] { mnuHorinzontal, mnuVertical, cascataToolStripMenuItem });
             mnuCascata.Name = "mnuCascata";
             mnuCascata.Size = new Size(74, 24);
             mnuCascata.Text = "&Cascata";
-            mnuCascata.Click += mnuCascata_Click;
             // 
             // mnuHorinzontal
             // 
@@ -91,11 +91,16 @@
             mnuVertical.Text = "Lado a lado &Vertical";
             mnuVertical.Click += mnuVertical_Click;
             // 
-            // FrmPrincipal
+            // cascataToolStripMenuItem
             // 
+            cascataToolStripMenuItem.Name = "cascataToolStripMenuItem";
+            cascataToolStripMenuItem.Size = new Size(245, 26);
+            cascataToolStripMenuItem.Text = "&Cascata";
+            // 
+            // FrmPrincipal
+            //
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.Control;
             ClientSize = new Size(1022, 453);
             Controls.Add(menuStrip1);
             IsMdiContainer = true;
@@ -117,5 +122,6 @@
         private ToolStripMenuItem mnuCascata;
         private ToolStripMenuItem mnuHorinzontal;
         private ToolStripMenuItem mnuVertical;
+        private ToolStripMenuItem cascataToolStripMenuItem;
     }
 }
