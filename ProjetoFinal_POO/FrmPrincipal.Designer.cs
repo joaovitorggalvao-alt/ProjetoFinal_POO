@@ -30,16 +30,18 @@
         {
             menuStrip1 = new MenuStrip();
             mnuCadastro = new ToolStripMenuItem();
-            mnuNovoCadastro = new ToolStripMenuItem();
             mnuListagem = new ToolStripMenuItem();
             mnuSair = new ToolStripMenuItem();
+            mnuCascata = new ToolStripMenuItem();
+            mnuHorinzontal = new ToolStripMenuItem();
+            mnuVertical = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // menuStrip1
             // 
             menuStrip1.ImageScalingSize = new Size(20, 20);
-            menuStrip1.Items.AddRange(new ToolStripItem[] { mnuCadastro, mnuListagem, mnuSair });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { mnuCadastro, mnuListagem, mnuSair, mnuCascata });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Size = new Size(1022, 28);
@@ -48,17 +50,10 @@
             // 
             // mnuCadastro
             // 
-            mnuCadastro.DropDownItems.AddRange(new ToolStripItem[] { mnuNovoCadastro });
             mnuCadastro.Name = "mnuCadastro";
             mnuCadastro.Size = new Size(82, 24);
             mnuCadastro.Text = "&Cadastro";
-            // 
-            // mnuNovoCadastro
-            // 
-            mnuNovoCadastro.Name = "mnuNovoCadastro";
-            mnuNovoCadastro.Size = new Size(224, 26);
-            mnuNovoCadastro.Text = "&Novo Cadastro";
-            mnuNovoCadastro.Click += mnuNovoCadastro_Click;
+            mnuCadastro.Click += mnuCadastro_Click;
             // 
             // mnuListagem
             // 
@@ -73,6 +68,28 @@
             mnuSair.Size = new Size(48, 24);
             mnuSair.Text = "&Sair";
             mnuSair.Click += mnuSair_Click;
+            // 
+            // mnuCascata
+            // 
+            mnuCascata.DropDownItems.AddRange(new ToolStripItem[] { mnuHorinzontal, mnuVertical });
+            mnuCascata.Name = "mnuCascata";
+            mnuCascata.Size = new Size(74, 24);
+            mnuCascata.Text = "&Cascata";
+            mnuCascata.Click += mnuCascata_Click;
+            // 
+            // mnuHorinzontal
+            // 
+            mnuHorinzontal.Name = "mnuHorinzontal";
+            mnuHorinzontal.Size = new Size(245, 26);
+            mnuHorinzontal.Text = "Lado a lado &Horizontal";
+            mnuHorinzontal.Click += mnuHorinzontal_Click;
+            // 
+            // mnuVertical
+            // 
+            mnuVertical.Name = "mnuVertical";
+            mnuVertical.Size = new Size(245, 26);
+            mnuVertical.Text = "Lado a lado &Vertical";
+            mnuVertical.Click += mnuVertical_Click;
             // 
             // FrmPrincipal
             // 
@@ -97,6 +114,8 @@
         private ToolStripMenuItem mnuCadastro;
         private ToolStripMenuItem mnuListagem;
         private ToolStripMenuItem mnuSair;
-        private ToolStripMenuItem mnuNovoCadastro;
+        private ToolStripMenuItem mnuCascata;
+        private ToolStripMenuItem mnuHorinzontal;
+        private ToolStripMenuItem mnuVertical;
     }
 }

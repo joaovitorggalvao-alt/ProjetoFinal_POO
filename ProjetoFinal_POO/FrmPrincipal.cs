@@ -21,14 +21,11 @@ namespace ProjetoFinal_POO
         {
             FrmListagem telaListagem = new FrmListagem();
 
-            // Define o MDI Parent
             telaListagem.MdiParent = this;
-
-            // Exibe a tela
             telaListagem.Show();
         }
 
-        private void mnuNovoCadastro_Click(object sender, EventArgs e)
+        private void mnuCadastro_Click(object sender, EventArgs e)
         {
             Form? formExistente = Application.OpenForms["FrmCadastro"];
 
@@ -47,7 +44,23 @@ namespace ProjetoFinal_POO
             }
 
         }
-        
+
+        private void mnuCascata_Click(object sender, EventArgs e)
+        {
+
+            LayoutMdi(MdiLayout.Cascade);)
+
+        }
+
+        private void mnuHorinzontal_Click(object sender, EventArgs e)
+        {
+            LayoutMdi(MdiLayout.TileHorizontal);
+        }
+
+        private void mnuVertical_Click(object sender, EventArgs e)
+        {
+            LayoutMdi(MdiLayout.TileVertical);
+        }
     }
-    
+
 }
