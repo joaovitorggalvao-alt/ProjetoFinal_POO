@@ -48,7 +48,7 @@ namespace ProjetoFinal_POO
         private void mnuCascata_Click(object sender, EventArgs e)
         {
 
-            LayoutMdi(MdiLayout.Cascade);)
+            LayoutMdi(MdiLayout.Cascade);
 
         }
 
@@ -61,6 +61,7 @@ namespace ProjetoFinal_POO
         {
             LayoutMdi(MdiLayout.TileVertical);
         }
+
     }
 
 }
