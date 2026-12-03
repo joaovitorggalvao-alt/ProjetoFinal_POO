@@ -36,6 +36,7 @@
             mnuCascata = new ToolStripMenuItem();
             mnuHorinzontal = new ToolStripMenuItem();
             mnuVertical = new ToolStripMenuItem();
+            cascataToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -45,7 +46,7 @@
             menuStrip1.Items.AddRange(new ToolStripItem[] { mnuCadastro, mnuListagem, mnuSair, mnuCascata });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
-            menuStrip1.Size = new Size(1198, 28);
+            menuStrip1.Size = new Size(1022, 28);
             menuStrip1.TabIndex = 5;
             menuStrip1.Text = "menuStrip1";
             // 
@@ -72,11 +73,10 @@
             // 
             // mnuCascata
             // 
-            mnuCascata.DropDownItems.AddRange(new ToolStripItem[] { mnuHorinzontal, mnuVertical });
+            mnuCascata.DropDownItems.AddRange(new ToolStripItem[] { mnuHorinzontal, mnuVertical, cascataToolStripMenuItem });
             mnuCascata.Name = "mnuCascata";
             mnuCascata.Size = new Size(74, 24);
             mnuCascata.Text = "&Cascata";
-            mnuCascata.Click += mnuCascata_Click;
             // 
             // mnuHorinzontal
             // 
@@ -92,18 +92,24 @@
             mnuVertical.Text = "Lado a lado &Vertical";
             mnuVertical.Click += mnuVertical_Click;
             // 
+            // cascataToolStripMenuItem
+            // 
+            cascataToolStripMenuItem.Name = "cascataToolStripMenuItem";
+            cascataToolStripMenuItem.Size = new Size(245, 26);
+            cascataToolStripMenuItem.Text = "&Cascata";
+            // 
             // FrmPrincipal
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.Control;
-            ClientSize = new Size(1198, 505);
+            ClientSize = new Size(1022, 453);
             Controls.Add(menuStrip1);
             Icon = (Icon)resources.GetObject("$this.Icon");
             IsMdiContainer = true;
             MainMenuStrip = menuStrip1;
             Name = "FrmPrincipal";
             Text = "Academia NEXTfit";
+            
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
             ResumeLayout(false);
@@ -119,5 +125,6 @@
         private ToolStripMenuItem mnuCascata;
         private ToolStripMenuItem mnuHorinzontal;
         private ToolStripMenuItem mnuVertical;
+        private ToolStripMenuItem cascataToolStripMenuItem;
     }
 }

@@ -28,31 +28,43 @@
         /// </summary>
         private void InitializeComponent()
         {
-            comboBox1 = new ComboBox();
+
+            label1 = new Label();
             SuspendLayout();
             // 
-            // comboBox1
+            // label1
             // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "Mensal", "Trimestral", "Semestral", "Anual" });
-            comboBox1.Location = new Point(175, 149);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(151, 28);
-            comboBox1.TabIndex = 0;
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.Azure;
+            label1.Location = new Point(58, 24);
+            label1.Name = "label1";
+            label1.Size = new Size(161, 28);
+            label1.TabIndex = 0;
+            label1.Text = "Dados Pessoais ";
+            label1.Click += label1_Click;
+
             // 
             // FrmCadastro
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1221, 590);
-            Controls.Add(comboBox1);
+
+            ClientSize = new Size(800, 450);
+            Controls.Add(label1);
+            MaximizeBox = false;
             Name = "FrmCadastro";
-            Text = "FrmCadastro";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Cadastro de Aluno";
+            Load += FrmCadastro_Load;
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
-        private ComboBox comboBox1;
+        private Label label1;
+
     }
 }
