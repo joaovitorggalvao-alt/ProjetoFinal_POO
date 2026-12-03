@@ -15,14 +15,6 @@ namespace ProjetoFinal_POO
             InitializeComponent();
         }
 
-        private void FrmCadastro_Load(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label1_Click(object sender, EventArgs e)
-        {
-
-        }
+        
     }
 }
