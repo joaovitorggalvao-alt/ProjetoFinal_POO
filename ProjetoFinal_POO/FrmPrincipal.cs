@@ -53,11 +53,6 @@ namespace ProjetoFinal_POO
             }
         }
 
-        private void cascataToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            this.LayoutMdi(MdiLayout.Cascade);
-
-        }
 
         private void mnuHorinzontal_Click(object sender, EventArgs e)
         {
@@ -67,6 +62,11 @@ namespace ProjetoFinal_POO
         private void mnuVertical_Click(object sender, EventArgs e)
         {
             this.LayoutMdi(MdiLayout.TileVertical);
+        }
+
+        private void mnuCascata_Click(object sender, EventArgs e)
+        {
+            this.LayoutMdi(MdiLayout.Cascade);
         }
 
         private void AplicarTema(Control container, bool dark)
@@ -157,6 +157,6 @@ namespace ProjetoFinal_POO
             public override Color SeparatorLight => Color.FromArgb(60, 60, 72);
         }
 
-        
+       
     }
 }

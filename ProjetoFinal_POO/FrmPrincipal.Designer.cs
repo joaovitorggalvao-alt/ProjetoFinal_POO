@@ -33,17 +33,18 @@
             mnuCadastro = new ToolStripMenuItem();
             mnuListagem = new ToolStripMenuItem();
             mnuSair = new ToolStripMenuItem();
-            mnuCascata = new ToolStripMenuItem();
+            mnuJanela = new ToolStripMenuItem();
             mnuHorinzontal = new ToolStripMenuItem();
             mnuVertical = new ToolStripMenuItem();
-            cascataToolStripMenuItem = new ToolStripMenuItem();
+            mnuCascata = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // menuStrip1
             // 
+            menuStrip1.Font = new Font("Segoe UI", 9F);
             menuStrip1.ImageScalingSize = new Size(20, 20);
-            menuStrip1.Items.AddRange(new ToolStripItem[] { mnuCadastro, mnuListagem, mnuSair, mnuCascata });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { mnuCadastro, mnuListagem, mnuSair, mnuJanela });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Size = new Size(1022, 28);
@@ -71,12 +72,12 @@
             mnuSair.Text = "&Sair";
             mnuSair.Click += mnuSair_Click;
             // 
-            // mnuCascata
+            // mnuJanela
             // 
-            mnuCascata.DropDownItems.AddRange(new ToolStripItem[] { mnuHorinzontal, mnuVertical, cascataToolStripMenuItem });
-            mnuCascata.Name = "mnuCascata";
-            mnuCascata.Size = new Size(74, 24);
-            mnuCascata.Text = "&Cascata";
+            mnuJanela.DropDownItems.AddRange(new ToolStripItem[] { mnuHorinzontal, mnuVertical, mnuCascata });
+            mnuJanela.Name = "mnuJanela";
+            mnuJanela.Size = new Size(64, 24);
+            mnuJanela.Text = "&Janela";
             // 
             // mnuHorinzontal
             // 
@@ -92,11 +93,12 @@
             mnuVertical.Text = "Lado a lado &Vertical";
             mnuVertical.Click += mnuVertical_Click;
             // 
-            // cascataToolStripMenuItem
+            // mnuCascata
             // 
-            cascataToolStripMenuItem.Name = "cascataToolStripMenuItem";
-            cascataToolStripMenuItem.Size = new Size(245, 26);
-            cascataToolStripMenuItem.Text = "&Cascata";
+            mnuCascata.Name = "mnuCascata";
+            mnuCascata.Size = new Size(245, 26);
+            mnuCascata.Text = "&Cascata";
+            mnuCascata.Click += mnuCascata_Click;
             // 
             // FrmPrincipal
             // 
@@ -109,7 +111,6 @@
             MainMenuStrip = menuStrip1;
             Name = "FrmPrincipal";
             Text = "Academia NEXTfit";
-            
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
             ResumeLayout(false);
@@ -122,9 +123,9 @@
         private ToolStripMenuItem mnuCadastro;
         private ToolStripMenuItem mnuListagem;
         private ToolStripMenuItem mnuSair;
-        private ToolStripMenuItem mnuCascata;
+        private ToolStripMenuItem mnuJanela;
         private ToolStripMenuItem mnuHorinzontal;
         private ToolStripMenuItem mnuVertical;
-        private ToolStripMenuItem cascataToolStripMenuItem;
+        private ToolStripMenuItem mnuCascata;
     }
 }
