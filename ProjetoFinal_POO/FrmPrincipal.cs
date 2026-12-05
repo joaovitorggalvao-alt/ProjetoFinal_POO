@@ -157,6 +157,5 @@ namespace ProjetoFinal_POO
             public override Color SeparatorLight => Color.FromArgb(60, 60, 72);
         }
 
-       
     }
 }
