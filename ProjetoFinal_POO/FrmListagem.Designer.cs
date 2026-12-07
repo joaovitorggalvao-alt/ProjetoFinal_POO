@@ -58,6 +58,7 @@
             btnAtualizar.StateCommon.Content.ShortText.Color1 = Color.White;
             btnAtualizar.TabIndex = 1;
             btnAtualizar.Values.Text = "ATUALIZAR";
+            btnAtualizar.Click += btnAtualizar_Click;
             // 
             // FrmListagem
             // 

@@ -17,6 +17,11 @@ namespace ProjetoFinal_POO
 
         private void FrmListagem_Load(object sender, EventArgs e)
         {
+            
+        }
+
+        private void btnAtualizar_Click(object sender, EventArgs e)
+        {
             CarregarAlunos();
         }
         private void CarregarAlunos()
@@ -63,5 +68,7 @@ namespace ProjetoFinal_POO
                 dgvAlunos.Columns["Valor"].DefaultCellStyle.Format = "C2";
             }
         }
+
+       
     }
 }
